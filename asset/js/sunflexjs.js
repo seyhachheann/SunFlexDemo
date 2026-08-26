@@ -167,7 +167,7 @@ document.addEventListener('DOMContentLoaded', function () {
 (function () {
   const cards = [
     { src: "asset/img/Our-Team/sunflexxbitdefender.jpg", eyebrow: "SunFlex | Bidefender", label: "EDR/XDR & MDR" },
-    { src: "asset/img/Our-Team/SunflexXBitdefender3.jpg", eyebrow: "SunFlex | Bidefender", label: "EDR/XDR & MDR" },
+    { src: "asset/img/Our-Team/SunFlexXBitdefender3.jpg", eyebrow: "SunFlex | Bidefender", label: "EDR/XDR & MDR" },
     { src: "asset/img/Our-Team/SunFlexXFortinet.jpg",      eyebrow: "SunFlex | Fortinet",         label: "Network Security" },
     { src: "asset/img/Our-Team/SunflexXoracle1.jpg",      eyebrow: "SunFlex | Oracle",    label: "Enterprise AI" },
     { src: "asset/img/Our-Team/SunFlexXOracle2.jpg",   eyebrow: "SunFlex | Oracle",    label: "Enterprise AI" },
